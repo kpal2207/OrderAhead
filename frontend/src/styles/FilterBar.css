@@ -1,0 +1,43 @@
+.filter-bar{
+    display:flex;
+    gap:12px;
+    margin-bottom:24px;
+    overflow-x:auto;
+    padding-bottom:4px;
+}
+
+.filter-bar::-webkit-scrollbar{
+    display:none;
+}
+
+.filter-btn{
+
+    border:none;
+    padding:10px 20px;
+
+    border-radius:999px;
+
+    background:#fff;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    box-shadow:var(--shadow);
+
+    transition:.25s;
+
+    white-space:nowrap;
+
+}
+
+.filter-btn:hover{
+    transform:translateY(-2px);
+}
+
+.filter-btn.active{
+
+    background:var(--primary);
+    color:#fff;
+
+}

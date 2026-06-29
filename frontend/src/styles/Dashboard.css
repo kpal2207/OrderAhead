@@ -1,0 +1,24 @@
+.dashboard{
+    background:#f5f7fb;
+}
+
+.main{
+    margin-left:260px;
+    margin-right:320px;
+
+    min-height:100vh;
+
+    padding:30px;
+
+    overflow-y:auto;
+}
+
+.content{
+  display:flex;
+  gap:32px;
+  margin-top:24px;
+}
+
+.page{
+  flex:1;
+}

@@ -1,0 +1,43 @@
+.category-bar{
+    display:flex;
+    gap:14px;
+    overflow-x:auto;
+    margin:24px 0;
+    padding-bottom:6px;
+}
+
+.category-bar::-webkit-scrollbar{
+    display:none;
+}
+
+.category-btn{
+
+    border:none;
+    background:white;
+    padding:12px 22px;
+    border-radius:999px;
+
+    font-size:14px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:var(--shadow);
+
+    white-space:nowrap;
+}
+
+.category-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.category-btn.active{
+
+    background:var(--primary);
+    color:white;
+
+}

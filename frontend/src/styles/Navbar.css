@@ -1,0 +1,24 @@
+.navbar{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:24px;
+}
+
+.icon{
+    font-size:24px;
+    cursor:pointer;
+    color:#1f2937;
+    transition:.2s;
+}
+
+.icon:hover{
+    color:#635bff;
+    transform:scale(1.1);
+}

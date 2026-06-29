@@ -1,0 +1,206 @@
+.menu-card{
+
+    background:var(--card);
+    border-radius:18px;
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+    position:relative;
+
+    transition:.25s;
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.menu-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+
+}
+
+.favorite-btn{
+
+    position:absolute;
+
+    top:15px;
+    right:15px;
+
+    width:40px;
+    height:40px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    cursor:pointer;
+
+    display:grid;
+    place-items:center;
+
+    transition:.2s;
+
+}
+
+.favorite-btn.active{
+
+    color:#ef4444;
+
+}
+
+.food-image{
+
+    height:170px;
+
+    display:grid;
+    place-items:center;
+
+    font-size:72px;
+
+    background:linear-gradient(
+        135deg,
+        #fff7ed,
+        #fed7aa
+    );
+
+}
+
+.menu-info{
+
+    padding:20px;
+
+    flex:1;
+
+}
+
+.menu-info h3{
+
+    margin:0;
+
+    font-size:20px;
+
+}
+
+.menu-info p{
+
+    color:#6b7280;
+
+    margin:10px 0 18px;
+
+    min-height:42px;
+
+    font-size:14px;
+
+}
+
+.badges{
+
+    display:flex;
+
+    gap:8px;
+
+    margin-bottom:18px;
+
+}
+
+.badge{
+
+    padding:5px 10px;
+
+    border-radius:30px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+.veg{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+}
+
+.jain{
+
+    background:#ede9fe;
+
+    color:#6d28d9;
+
+}
+
+.bottom-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.price{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.time{
+
+    display:flex;
+
+    gap:5px;
+
+    align-items:center;
+
+    color:#6b7280;
+
+}
+
+.add-btn{
+
+    margin:20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+    transition:.2s;
+
+}
+
+.add-btn:hover{
+
+    filter:brightness(.95);
+
+}
