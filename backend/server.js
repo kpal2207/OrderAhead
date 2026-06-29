@@ -10,6 +10,9 @@ async function startServer() {
     console.log("✅ Connected to PostgreSQL");
     console.log("Database Time:", result.rows[0].now);
 
+    console.log("process.env.PORT =", process.env.PORT);
+    console.log("PORT variable =", PORT);
+
     app.listen(PORT, () => {
       console.log(`🚀 Server running on http://localhost:${PORT}`);
     });
