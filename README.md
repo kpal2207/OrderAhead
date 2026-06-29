@@ -106,17 +106,17 @@ npm run dev
 
 ## 📸 Screenshots
 
-### Home Page
+### Home
 
-(Add screenshot here)
+![Home](./frontend/public/screenshots/home.png)
 
 ### Menu
 
-(Add screenshot here)
+![Menu](./frontend/public/screenshots/menu.png)
 
 ### Cart
 
-(Add screenshot here)
+![Cart](./frontend/public/screenshots/cart.png)
 
 ---
 
@@ -136,4 +136,4 @@ npm run dev
 
 **Your Name**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/kpal22
