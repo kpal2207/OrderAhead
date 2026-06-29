@@ -1,30 +1,139 @@
-# OrderAhead
+# 🍽️ OrderAhead
 
-A full-stack canteen management system designed to streamline menu management, order processing, inventory tracking, and billing operations.
+A full-stack food ordering web application that allows users to browse menu items, add products to a cart, and place orders through a modern, responsive interface.
 
-## Tech Stack
+## 🚀 Features
 
-- React.js
+- 🍔 Browse menu by categories
+- 🔍 Search menu items
+- 🛒 Shopping cart with quantity management
+- 📦 Place orders
+- 🎨 Modern responsive UI
+- ⚡ RESTful backend APIs
+- 🗄️ PostgreSQL database integration
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React
+- Vite
+- CSS3
+- Axios
+
+### Backend
 - Node.js
 - Express.js
-- MySQL
 
-## Features
+### Database
+- PostgreSQL
 
-- Menu management
-- Student order placement
-- Inventory tracking
-- Billing and order management
-- Staff dashboard
-- Relational database with normalized schema
+### Tools
+- Git
+- GitHub
+- Render (Backend Deployment)
+- Vercel (Frontend Deployment)
 
-## Upcoming Improvements
+---
 
-- User authentication
-- Analytics dashboard
-- Order history
-- Admin reporting
+## 📂 Project Structure
 
-## Status
+```
+OrderAhead/
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── routes/
+│   ├── package.json
+│   └── server.js
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
 
-🚧 Under active development.
+---
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/OrderAhead.git
+```
+
+### 2. Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside `backend`:
+
+```env
+DB_USER=your_database_user
+DB_HOST=your_database_host
+DB_NAME=your_database_name
+DB_PASSWORD=your_database_password
+DB_PORT=5432
+```
+
+Start the backend:
+
+```bash
+npm start
+```
+
+---
+
+### 3. Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+### Home Page
+
+(Add screenshot here)
+
+### Menu
+
+(Add screenshot here)
+
+### Cart
+
+(Add screenshot here)
+
+---
+
+## 📌 Future Improvements
+
+- User Authentication
+- Order History
+- Payment Gateway
+- Admin Dashboard
+- Live Order Tracking
+- Favorite Items
+- Reviews & Ratings
+
+---
+
+## 👨‍💻 Author
+
+**Your Name**
+
+GitHub: https://github.com/YOUR_USERNAME
